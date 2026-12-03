@@ -143,8 +143,8 @@
       "entry_date": "2026-11-20"
     }
   ],
-  "sessions_since_rebalance": 0,
-  "last_mark_date": "2026-11-20",
+  "sessions_since_rebalance": 4,
+  "last_mark_date": "2026-12-02",
   "history": [
     {
       "date": "2026-07-23",
@@ -401,11 +401,27 @@
     {
       "date": "2026-11-22",
       "portfolio_value": 4437.582317662018
+    },
+    {
+      "date": "2026-11-25",
+      "portfolio_value": 4493.241629778404
+    },
+    {
+      "date": "2026-11-26",
+      "portfolio_value": 4510.114951343394
+    },
+    {
+      "date": "2026-12-02",
+      "portfolio_value": 4516.918796999925
+    },
+    {
+      "date": "2026-12-03",
+      "portfolio_value": 4485.296394180354
     }
   ],
-  "salary_accrued": 80.0,
+  "salary_accrued": 100.0,
   "bonus_accrued": 0.0,
-  "last_salary_month": "2026-11",
+  "last_salary_month": "2026-12",
   "rebalance_log": [
     {
       "date": "2026-07-22",
