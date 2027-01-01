@@ -143,8 +143,8 @@
       "entry_date": "2026-11-20"
     }
   ],
-  "sessions_since_rebalance": 17,
-  "last_mark_date": "2026-12-30",
+  "sessions_since_rebalance": 18,
+  "last_mark_date": "2026-12-31",
   "history": [
     {
       "date": "2026-07-23",
@@ -469,11 +469,15 @@
     {
       "date": "2026-12-30",
       "portfolio_value": 4609.290699106909
+    },
+    {
+      "date": "2027-01-01",
+      "portfolio_value": 4590.82565058912
     }
   ],
-  "salary_accrued": 100.0,
+  "salary_accrued": 120.0,
   "bonus_accrued": 0.0,
-  "last_salary_month": "2026-12",
+  "last_salary_month": "2027-01",
   "rebalance_log": [
     {
       "date": "2026-07-22",
